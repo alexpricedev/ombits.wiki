@@ -5,6 +5,19 @@
 - For the follower
   - It's a place to get the latest news from your favourite makers, get early access to projects and have your say in how the project is built.
 
+## V0 Features
+
+- Login / Sign-up etc.
+- Create new project
+  - Name
+  - Description
+- Add a new project update
+  - Title
+  - URL
+  - Markdown text body
+- Project page
+  - Timeline of project updates
+
 ## V1 Features
 
 - Home page (popular projects, latest projects)
