@@ -1,1 +1,1 @@
-Welcome to the open-build wiki!
+* [What the f*ck is OpenBuild](https://github.com/remotealex/open-build/wiki/What-the-f*ck-is-OpenBuild)
