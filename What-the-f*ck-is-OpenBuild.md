@@ -11,6 +11,7 @@
 - Create new project
   - Name
   - Description
+  - Stage (Idea, in development, preparing for launch etc)
 - Add a new project update
   - Title
   - URL
@@ -26,6 +27,7 @@
   - Name
   - Description
   - Categories (Dev tool, design tool, SaaS, OSS etc.)
+  - Estimated launch date
 - Add a new project update
   - Title
   - URL
@@ -39,6 +41,7 @@
 
 ## V2 Features
 
+- Code snippets
 - Polls (to help get feedback from users)
 - Notifications
 - Email newsletter of latest updates
