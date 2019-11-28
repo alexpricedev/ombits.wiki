@@ -1,0 +1,5 @@
+A dead simple todo list application that only lets you see one "bit" at a time.
+
+Each "bit" is a single action to take. If it consists of more than a single action, break it down into further "bits".
+
+That is all.
