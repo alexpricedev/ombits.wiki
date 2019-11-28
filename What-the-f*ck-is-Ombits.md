@@ -4,4 +4,4 @@ Each "bit" is a single action to take. If it consists of more than a single acti
 
 That is all.
 
-There will be lots of keyboard shortcuts and one day a mobile app with speak-to-text ;)
+There will be lots of keyboard shortcuts and one day a mobile app with speech-to-text ;)
