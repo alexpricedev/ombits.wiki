@@ -1,1 +1,1 @@
-* [What the f*ck is OpenBuild](https://github.com/remotealex/open-build/wiki/What-the-f*ck-is-OpenBuild)
+* [What the f*ck is OpenBuild ( sorry already shutdown, go somewhere else)](https://github.com/remotealex/open-build/wiki/What-the-f*ck-is-OpenBuild)
